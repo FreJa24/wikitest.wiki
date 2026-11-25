@@ -22,8 +22,6 @@ In diesem Wiki zeige ich meinen HTML-Beispielcode und das Bild aus meiner Gist-Ã
 </html>
 ```
 
-## Bild aus dem Gist
-
 ![Weihnachtsmann im Kamin](https://gist.githubusercontent.com/FreJa24/353e2f0f08465e81bba09f50dcdf35f0/raw/5029ca89e32b66d367560d198745c0f729419d95/weihnachtsmann.svg)
 
 Der Weihnachtsmann steckt im Kamin fest.
